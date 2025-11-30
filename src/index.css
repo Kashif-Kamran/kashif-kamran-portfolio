@@ -44,11 +44,11 @@ All colors MUST be HSL.
     --green-accent: 142 76% 64%;
     --blue-accent: 213 100% 65%;
     --pink-accent: 330 76% 64%;
-    
+
     /* Glass Effect */
     --glass-bg: 0 0% 100% / 0.04;
     --glass-border: 0 0% 100% / 0.08;
-    
+
     --sidebar-background: 240 6% 10%;
     --sidebar-foreground: 240 5% 96%;
     --sidebar-primary: 263 70% 65%;
@@ -100,22 +100,32 @@ All colors MUST be HSL.
     background-image: linear-gradient(
         0deg,
         transparent 24%,
-        hsl(var(--primary) / 0.03) 25%,
-        hsl(var(--primary) / 0.03) 26%,
-        transparent 27%
+        hsl(var(--primary) / 0.08) 25%,
+        hsl(var(--primary) / 0.08) 26%,
+        transparent 27%,
+        transparent 74%,
+        hsl(var(--primary) / 0.08) 75%,
+        hsl(var(--primary) / 0.08) 76%,
+        transparent 77%,
+        transparent
       ),
       linear-gradient(
         90deg,
         transparent 24%,
-        hsl(var(--primary) / 0.03) 25%,
-        hsl(var(--primary) / 0.03) 26%,
-        transparent 27%
+        hsl(var(--primary) / 0.08) 25%,
+        hsl(var(--primary) / 0.08) 26%,
+        transparent 27%,
+        transparent 74%,
+        hsl(var(--primary) / 0.08) 75%,
+        hsl(var(--primary) / 0.08) 76%,
+        transparent 77%,
+        transparent
       );
-    background-size: 50px 50px;
+    background-size: 60px 60px;
     background-position: center center;
     background-attachment: fixed;
   }
-  
+
   /* Custom scrollbar */
   ::-webkit-scrollbar {
     width: 8px;
@@ -142,30 +152,30 @@ All colors MUST be HSL.
     box-shadow: 0 4px 20px hsl(0 0% 0% / 0.3);
     transition: all 0.3s ease;
   }
-  
+
   .glass-card:hover {
     box-shadow: 0 0 30px hsl(var(--primary) / 0.3);
     background-color: hsl(var(--primary) / 0.05);
   }
-  
+
   /* Glowing Text */
   .glowing-text {
     text-shadow: 0 0 8px hsl(var(--primary) / 0.3);
   }
-  
+
   /* Hero Glow Frame */
   .hero-glow-frame {
     box-shadow: 0 0 15px hsl(var(--primary) / 0.9),
       0 0 50px hsl(var(--primary) / 0.4);
   }
-  
+
   /* Glitch Text Animation */
   .glitch-text {
     position: relative;
     color: hsl(var(--foreground));
     text-shadow: 0 0 5px hsl(var(--primary) / 0.5);
   }
-  
+
   .glitch-text:before,
   .glitch-text:after {
     content: attr(data-text);
@@ -175,14 +185,14 @@ All colors MUST be HSL.
     width: 100%;
     height: 100%;
   }
-  
+
   .glitch-text:before {
     left: 2px;
     text-shadow: -2px 0 hsl(var(--primary));
     animation: glitch-anim 2s infinite linear alternate-reverse;
     clip-path: inset(0);
   }
-  
+
   .glitch-text:after {
     left: -2px;
     text-shadow: -2px 0 hsl(var(--cyan-accent));
@@ -201,7 +211,7 @@ All colors MUST be HSL.
       transform: translateX(-50%);
     }
   }
-  
+
   @keyframes scroll-ltr {
     0% {
       transform: translateX(-50%);
@@ -210,7 +220,7 @@ All colors MUST be HSL.
       transform: translateX(0);
     }
   }
-  
+
   @keyframes glitch-anim {
     0% {
       clip-path: inset(45% 0 10% 0);
@@ -231,7 +241,7 @@ All colors MUST be HSL.
       clip-path: inset(90% 0 5% 0);
     }
   }
-  
+
   @keyframes glitch-anim-2 {
     0% {
       clip-path: inset(10% 0 70% 0);
@@ -252,15 +262,15 @@ All colors MUST be HSL.
       clip-path: inset(5% 0 90% 0);
     }
   }
-  
+
   .animate-scroll-rtl {
     animation: scroll-rtl 30s linear infinite;
   }
-  
+
   .animate-scroll-ltr {
     animation: scroll-ltr 30s linear infinite;
   }
-  
+
   .mask-gradient {
     mask-image: linear-gradient(
       90deg,
